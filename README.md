@@ -1,4 +1,4 @@
-# fraud-detection-10academy
+# fraud-detection
 # Fraud Detection Project - Adey Innovations Inc.
 
 ## Project Overview
